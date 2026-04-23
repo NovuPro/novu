@@ -1,0 +1,2 @@
+# novu
+Novu App - legal
